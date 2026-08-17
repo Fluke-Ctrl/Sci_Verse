@@ -154,7 +154,7 @@ QualitySettings:
     asyncUploadBufferSize: 16
     asyncUploadPersistentBuffer: 1
     resolutionScalingFixedDPIFactor: 1
-    customRenderPipeline: {fileID: 11400000, guid: 2cf6d4b3814e0e24aa30e4183ba7aa06, type: 2}
+    customRenderPipeline: {fileID: 11400000, guid: 9f2698a97f02643bdb468c58bb72f156, type: 2}
     terrainQualityOverrides: 0
     terrainPixelError: 1
     terrainDetailDensityScale: 1
