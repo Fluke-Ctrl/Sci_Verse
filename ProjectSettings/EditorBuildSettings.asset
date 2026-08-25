@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/_Course Library/Source Files/Sample Scenes/ModernRoom_Sample.unity
+    path: Assets/Ass/_Course Library/Source Files/Sample Scenes/ModernRoom_Sample.unity
     guid: bbae9a62884d5c744bb7fed2e671b6a4
   - enabled: 0
     path: Assets/Scenes/Aaron S VR Room - 1.2.unity
@@ -83,4 +83,3 @@ EditorBuildSettings:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: d4e5bdbec2c8f874f9430c3dc095ff25, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 252bea5c0aac647f381f7ac71f9619c7, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 83269b782f201db48b7677797d4cb1a4, type: 2}
-  m_UseUCBPForAssetBundles: 0
