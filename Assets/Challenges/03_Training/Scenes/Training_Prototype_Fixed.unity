@@ -2730,7 +2730,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 1847
+    m_Bits: 4294967295
 --- !u!114 &263574723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15182,7 +15182,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 1847
+    m_Bits: 4294967295
 --- !u!114 &1963046886
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16168,7 +16168,7 @@ MonoBehaviour:
   m_CheckFor3DOcclusion: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 1847
+    m_Bits: 4294967295
   m_RaycastTriggerInteraction: 1
 --- !u!114 &2095114519
 MonoBehaviour:
@@ -16186,7 +16186,7 @@ MonoBehaviour:
   m_BlockingObjects: 0
   m_BlockingMask:
     serializedVersion: 2
-    m_Bits: 1847
+    m_Bits: 4294967295
 --- !u!114 &2095114520
 MonoBehaviour:
   m_ObjectHideFlags: 0
