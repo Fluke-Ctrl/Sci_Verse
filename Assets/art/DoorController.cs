@@ -10,10 +10,10 @@ public class DoorController : MonoBehaviour
 
     public void OpenDoor()
     {
-        animator.SetTrigger("isOpen", true);
+        animator.SetTrigger("isOpen");
     }
     public void CloseDoor()
     {
-        animator.SetTrigger("isOpen", false);
+        animator.SetTrigger("isOpen");
     }
 }
