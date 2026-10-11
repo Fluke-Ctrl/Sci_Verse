@@ -6,7 +6,7 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 0
-    path: Assets/Ass/_Course Library/Source Files/Sample Scenes/ModernRoom_Sample.unity
+    path: Assets/art/Ass/Archan/Source Files/Sample Scenes/ModernRoom_Sample.unity
     guid: bbae9a62884d5c744bb7fed2e671b6a4
   - enabled: 0
     path: Assets/Scenes/Aaron S VR Room - 1.2.unity
