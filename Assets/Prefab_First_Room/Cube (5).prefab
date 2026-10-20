@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 1842505596122026930}
   - component: {fileID: 7664225213882041841}
   - component: {fileID: 4478782133572241579}
-  - component: {fileID: 8134358445373913334}
   - component: {fileID: 8011759282904554747}
   m_Layer: 0
   m_Name: Cube (5)
@@ -108,26 +107,12 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &8134358445373913334
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7904383945849342282}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7124f557a0d2d1d4cb3b8fad51c00c91, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Target
-  isHit: 0
-  hitMaterial: {fileID: 8388242491016390830, guid: ec1d078eac8ae4a068f04257fba88023, type: 3}
 --- !u!114 &8011759282904554747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140,3 +125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d1d40e1c3dac854c99663470001ba04, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallTarget
+  targetRenderer: {fileID: 7664225213882041841}
+  redMaterial: {fileID: 2100000, guid: a96bcb6f90397644083ea619343cc34c, type: 2}
+  greenMaterial: {fileID: 2100000, guid: 6becdf13761cefd4c9640660f25dde8b, type: 2}
+  rewardManager: {fileID: 0}
