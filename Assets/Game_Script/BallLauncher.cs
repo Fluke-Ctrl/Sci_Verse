@@ -1,42 +1,64 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
 
 public class BallLauncher : MonoBehaviour
 {
     [Header("Ball Settings")]
     public GameObject ballPrefab;
-    public Transform firePoint;
-    public float shootForce = 15f;
-    public bool isHit = false;
+    public Transform launchPoint;
+    public float launchForce = 15f;
 
-    // ฟังก์ชันนี้จะถูกเรียกจาก XR Button
+    [Header("Fire Settings")]
+    public float fireCooldown = 0.3f;
+
+    private float nextFireTime;
+
+    private void Update()
+    {
+        // คลิกซ้ายเพื่อยิง
+        if (Input.GetMouseButtonDown(0))
+        {
+            Shoot();
+        }
+    }
+
     public void Shoot()
     {
-        // สร้างลูกบอลตรงตำแหน่ง FirePoint
+        if (Time.time < nextFireTime)
+            return;
+
+        if (ballPrefab == null || launchPoint == null)
+        {
+            Debug.LogWarning(
+                "Please assign Ball Prefab and Launch Point!"
+            );
+            return;
+        }
+
+        nextFireTime = Time.time + fireCooldown;
+
         GameObject ball = Instantiate(
             ballPrefab,
-            firePoint.position,
-            firePoint.rotation
+            launchPoint.position,
+            launchPoint.rotation
         );
 
-        // ดึง Rigidbody ของลูกบอล
         Rigidbody rb = ball.GetComponent<Rigidbody>();
 
-        // ยิงลูกบอลไปด้านหน้า
-        rb.AddForce(
-            firePoint.forward * shootForce,
-            ForceMode.Impulse
-        );
-
-        if (!isHit)
+        if (rb != null)
         {
-            isHit = true;
+            rb.AddForce(
+                launchPoint.forward * launchForce,
+                ForceMode.Impulse
+            );
 
-            Debug.Log("Ball Hit Target");
-
-            Destroy(ball);
-
+            Debug.Log("Ball Fired!");
         }
-        // ลบลูกบอลหลังจาก 5 วินาที
-        Destroy(ball, 5f);
+        else
+        {
+            Debug.LogError(
+                "Ball Prefab has no Rigidbody!"
+            );
+        }
     }
 }

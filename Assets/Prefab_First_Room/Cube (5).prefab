@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7664225213882041841}
   - component: {fileID: 4478782133572241579}
   - component: {fileID: 8134358445373913334}
+  - component: {fileID: 8011759282904554747}
   m_Layer: 0
   m_Name: Cube (5)
   m_TagString: Untagged
@@ -120,10 +121,22 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7904383945849342282}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7124f557a0d2d1d4cb3b8fad51c00c91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Target
   isHit: 0
   hitMaterial: {fileID: 8388242491016390830, guid: ec1d078eac8ae4a068f04257fba88023, type: 3}
+--- !u!114 &8011759282904554747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7904383945849342282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d1d40e1c3dac854c99663470001ba04, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BallTarget

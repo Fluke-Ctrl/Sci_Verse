@@ -13,6 +13,7 @@ TagManager:
   - Trail
   - Ball
   - PuzzleBox
+  - BallProjectile
   layers:
   - Default
   - TransparentFX
