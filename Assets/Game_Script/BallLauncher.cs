@@ -11,7 +11,27 @@ public class BallLauncher : MonoBehaviour
     [Header("Fire Settings")]
     public float fireCooldown = 0.3f;
 
+    [Header("Sound Effect")]
+    public AudioSource audioSource;
+    public AudioClip fireSound;
+    [Range(0f, 1f)]
+    public float soundVolume = 1f;
+
+    [Header("Muzzle Flash Effect")]
+    public ParticleSystem muzzleFlash;
+
+    [Header("Muzzle Light Effect")]
+    public Light muzzleLight;
+    public float lightDuration = 0.05f;
+
     private float nextFireTime;
+    private float lightOffTime;
+
+    private void Start()
+    {
+        if (muzzleLight != null)
+            muzzleLight.enabled = false;
+    }
 
     private void Update()
     {
@@ -19,6 +39,14 @@ public class BallLauncher : MonoBehaviour
         if (Input.GetMouseButtonDown(0))
         {
             Shoot();
+        }
+
+        // ปิดแสงวาบหลังเวลาที่กำหนด
+        if (muzzleLight != null &&
+            muzzleLight.enabled &&
+            Time.time >= lightOffTime)
+        {
+            muzzleLight.enabled = false;
         }
     }
 
@@ -37,6 +65,7 @@ public class BallLauncher : MonoBehaviour
 
         nextFireTime = Time.time + fireCooldown;
 
+        // สร้างกระสุน
         GameObject ball = Instantiate(
             ballPrefab,
             launchPoint.position,
@@ -51,8 +80,6 @@ public class BallLauncher : MonoBehaviour
                 launchPoint.forward * launchForce,
                 ForceMode.Impulse
             );
-
-            Debug.Log("Ball Fired!");
         }
         else
         {
@@ -60,5 +87,26 @@ public class BallLauncher : MonoBehaviour
                 "Ball Prefab has no Rigidbody!"
             );
         }
+
+        // เล่นเสียงยิง
+        if (audioSource != null && fireSound != null)
+        {
+            audioSource.PlayOneShot(fireSound, soundVolume);
+        }
+
+        // เล่น Particle Effect ที่ปากกระบอกปืน
+        if (muzzleFlash != null)
+        {
+            muzzleFlash.Play();
+        }
+
+        // เปิดแสงวาบ
+        if (muzzleLight != null)
+        {
+            muzzleLight.enabled = true;
+            lightOffTime = Time.time + lightDuration;
+        }
+
+        Debug.Log("Ball Fired!");
     }
 }
