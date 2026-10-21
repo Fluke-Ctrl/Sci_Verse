@@ -1,5 +1,4 @@
-﻿
-using UnityEngine;
+﻿using UnityEngine;
 
 public class BallLauncher : MonoBehaviour
 {
@@ -17,8 +16,8 @@ public class BallLauncher : MonoBehaviour
     [Range(0f, 1f)]
     public float soundVolume = 1f;
 
-    [Header("Muzzle Flash Effect")]
-    public ParticleSystem muzzleFlash;
+    [Header("Muzzle Flash Effects")]
+    public ParticleSystem[] muzzleFlashEffects = new ParticleSystem[5];
 
     [Header("Muzzle Light Effect")]
     public Light muzzleLight;
@@ -35,13 +34,11 @@ public class BallLauncher : MonoBehaviour
 
     private void Update()
     {
-        // คลิกซ้ายเพื่อยิง
         if (Input.GetMouseButtonDown(0))
         {
             Shoot();
         }
 
-        // ปิดแสงวาบหลังเวลาที่กำหนด
         if (muzzleLight != null &&
             muzzleLight.enabled &&
             Time.time >= lightOffTime)
@@ -83,9 +80,7 @@ public class BallLauncher : MonoBehaviour
         }
         else
         {
-            Debug.LogError(
-                "Ball Prefab has no Rigidbody!"
-            );
+            Debug.LogError("Ball Prefab has no Rigidbody!");
         }
 
         // เล่นเสียงยิง
@@ -94,10 +89,38 @@ public class BallLauncher : MonoBehaviour
             audioSource.PlayOneShot(fireSound, soundVolume);
         }
 
-        // เล่น Particle Effect ที่ปากกระบอกปืน
-        if (muzzleFlash != null)
+        // เล่น Particle Effects ทั้ง 5 อัน
+        if (muzzleFlashEffects != null)
         {
-            muzzleFlash.Play();
+            for (int i = 0; i < muzzleFlashEffects.Length; i++)
+            {
+                ParticleSystem effect = muzzleFlashEffects[i];
+
+                if (effect == null)
+                {
+                    Debug.LogWarning(
+                        "Effect ช่อง " + i + " ยังไม่ได้ใส่"
+                    );
+                    continue;
+                }
+
+                // เปิดใช้งาน Effect
+                effect.gameObject.SetActive(true);
+
+                // ย้ายไปยังตำแหน่งปากกระบอกปืน
+                effect.transform.position = launchPoint.position;
+                effect.transform.rotation = launchPoint.rotation;
+
+                // ล้างอนุภาคเก่าและเล่นใหม่
+                effect.Stop(
+                    true,
+                    ParticleSystemStopBehavior.StopEmittingAndClear
+                );
+
+                effect.Play(true);
+
+                Debug.Log("ยิง Effect: " + effect.name);
+            }
         }
 
         // เปิดแสงวาบ
