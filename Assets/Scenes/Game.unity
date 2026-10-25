@@ -259656,6 +259656,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2312913101558305715, guid: 6c130e67f25d7dc43906047c150ba8d1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1822451907}
+    - targetCorrespondingSourceObject: {fileID: 2312913101558305715, guid: 6c130e67f25d7dc43906047c150ba8d1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1822451912}
   m_SourcePrefab: {fileID: 100100000, guid: 6c130e67f25d7dc43906047c150ba8d1, type: 3}
 --- !u!4 &872433177 stripped
 Transform:
@@ -354868,7 +354871,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8079870472565959453, guid: 731cbf0c4dc3cb14ca2f2a6b6d530b20, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1971453600}
   m_SourcePrefab: {fileID: 100100000, guid: 731cbf0c4dc3cb14ca2f2a6b6d530b20, type: 3}
 --- !u!4 &1206845240 stripped
 Transform:
@@ -536364,6 +536370,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.20458342, y: 0.045559194, z: 0.24660705}
   m_Center: {x: 0.0034301707, y: 0.0003707392, z: 0}
+--- !u!114 &1822451912
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822451901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabSound
+  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  releaseClip: {fileID: 0}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1001 &1822646852
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -544428,6 +544450,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8484273910905199866, guid: 7d7ab38b3aa61914184798e928ddda6b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1849576581}
+    - targetCorrespondingSourceObject: {fileID: 8484273910905199866, guid: 7d7ab38b3aa61914184798e928ddda6b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1849576586}
   m_SourcePrefab: {fileID: 100100000, guid: 7d7ab38b3aa61914184798e928ddda6b, type: 3}
 --- !u!4 &1849576575 stripped
 Transform:
@@ -544455,6 +544480,22 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.20458342, y: 0.045559194, z: 0.24660705}
   m_Center: {x: 0.0034339854, y: 0.0003657324, z: 0}
+--- !u!114 &1849576586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 547484916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabSound
+  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  releaseClip: {fileID: 0}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1001 &1849649255
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -582901,6 +582942,27 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1971445732}
   m_Mesh: {fileID: -1413302130480322362, guid: addde4eff0776ed4bbe5e82dc4e850fe, type: 3}
+--- !u!1 &1971453594 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8079870472565959453, guid: 731cbf0c4dc3cb14ca2f2a6b6d530b20, type: 3}
+  m_PrefabInstance: {fileID: 1206845239}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1971453600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1971453594}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabSound
+  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  releaseClip: {fileID: 0}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1001 &1971702822
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -617153,6 +617215,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PowerGun (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7157547168411587772, guid: 5cad486f5f0eec84abffb8308559afa4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 4429491507211599948, guid: 5cad486f5f0eec84abffb8308559afa4, type: 3}
@@ -634200,6 +634266,7 @@ GameObject:
   - component: {fileID: 8782996637434274023}
   - component: {fileID: 8782996637434274024}
   - component: {fileID: 8782996637434274025}
+  - component: {fileID: 8782996637434274026}
   m_Layer: 0
   m_Name: XR Origin (VR)
   m_TagString: Player
@@ -636332,6 +636399,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TeleportPlayer
   anchor: {fileID: 0}
   provider: {fileID: 1467429137}
+--- !u!114 &8782996637434274026
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 155480245869208569}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3fa924f52d7e9948ad033404abc23b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FootstepSound
+  head: {fileID: 0}
+  defaultClips:
+  - {fileID: 8300000, guid: 6e9542d6eaff28046b017d30d17de007, type: 3}
+  surfaces: []
+  stepDistance: 0.7
+  minSpeed: 0.3
+  teleportThreshold: 1
+  volume: 0.8
+  pitchRange: {x: 0.9, y: 1.1}
+  fadeOutTime: 0.08
+  stopWhenIdle: 1
+  idleDelay: 0.15
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  groundCheckDistance: 3
 --- !u!114 &8955975564100313070
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -636855,6 +636950,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7157547168411587772, guid: 5cad486f5f0eec84abffb8308559afa4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 9055288612730493726}
+    - targetCorrespondingSourceObject: {fileID: 7157547168411587772, guid: 5cad486f5f0eec84abffb8308559afa4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9055288612730493727}
   m_SourcePrefab: {fileID: 100100000, guid: 5cad486f5f0eec84abffb8308559afa4, type: 3}
 --- !u!4 &9055288612730493720 stripped
 Transform:
@@ -637164,6 +637262,22 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &9055288612730493727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9055288612730493722}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabSound
+  grabClip: {fileID: 8300000, guid: bbdad31340ff91641a45ab617ef122a3, type: 3}
+  releaseClip: {fileID: 0}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
