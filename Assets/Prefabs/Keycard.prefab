@@ -287,8 +287,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
   grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
   releaseClip: {fileID: 0}
+  impactClips:
+  - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
+  minImpactSpeed: 0.8
+  maxImpactSpeed: 6
+  minImpactVolume: 0.2
+  impactCooldown: 0.1
+  ignoreAfterRelease: 0.15
   volume: 1
   pitchRange: {x: 0.95, y: 1.05}
+  startOffset: 0
 --- !u!1 &6537126280681422184
 GameObject:
   m_ObjectHideFlags: 0

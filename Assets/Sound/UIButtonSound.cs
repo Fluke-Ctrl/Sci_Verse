@@ -1,0 +1,39 @@
+
+using UnityEngine;
+using UnityEngine.UI;
+
+[RequireComponent(typeof(Button))]
+public class UIButtonSound : MonoBehaviour
+{
+    [Header("Button Sound")]
+    public AudioSource audioSource;
+    public AudioClip clickSound;
+
+    [Range(0f, 1f)]
+    public float volume = 1f;
+
+    private Button button;
+
+    private void Awake()
+    {
+        button = GetComponent<Button>();
+
+        button.onClick.AddListener(PlayClickSound);
+    }
+
+    private void PlayClickSound()
+    {
+        if (audioSource != null && clickSound != null)
+        {
+            audioSource.PlayOneShot(clickSound, volume);
+        }
+    }
+
+    private void OnDestroy()
+    {
+        if (button != null)
+        {
+            button.onClick.RemoveListener(PlayClickSound);
+        }
+    }
+}
