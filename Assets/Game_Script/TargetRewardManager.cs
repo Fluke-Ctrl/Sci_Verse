@@ -11,10 +11,22 @@ public class TargetRewardManager : MonoBehaviour
     public GameObject rewardPrefab;
     public Transform rewardSpawnPoint;
 
+    [Header("Puzzle Passed Sound")]
+    public AudioSource audioSource;
+    public AudioClip puzzlePassedSound;
+    [Range(0f, 1f)]
+    public float soundVolume = 1f;
+
     private readonly HashSet<BallTarget> hitTargets =
         new HashSet<BallTarget>();
 
     private bool rewardSpawned = false;
+
+    private void Start()
+    {
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
+    }
 
     public void TargetHit(BallTarget target)
     {
@@ -52,6 +64,16 @@ public class TargetRewardManager : MonoBehaviour
 
         rewardSpawned = true;
 
+        // เล่นเสียงเมื่อผ่าน Puzzle
+        if (audioSource != null && puzzlePassedSound != null)
+        {
+            audioSource.PlayOneShot(
+                puzzlePassedSound,
+                soundVolume
+            );
+        }
+
+        // สร้างรางวัล
         Instantiate(
             rewardPrefab,
             rewardSpawnPoint.position,

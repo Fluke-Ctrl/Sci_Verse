@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
@@ -11,6 +12,13 @@ public class CardReader : XRSocketInteractor
     [Header("Success References")]
     public GameObject visualLockToHide;
     public MonoBehaviour handleToEnable;
+
+    [Header("Door Sound")]
+    public AudioSource audioSource;
+    public AudioClip doorSound;
+
+    [Range(0f, 1f)]
+    public float soundVolume = 1f;
 
     private Vector3 hoverEntry;
     private bool swipIsValid;
@@ -40,12 +48,30 @@ public class CardReader : XRSocketInteractor
     {
         base.OnHoverExited(args);
 
-        Vector3 entryToExit = keycardTransform.position - hoverEntry;
+        if (keycardTransform == null)
+            return;
+
+        Vector3 entryToExit =
+            keycardTransform.position - hoverEntry;
 
         if (swipIsValid && entryToExit.y < -0.15f)
         {
-            visualLockToHide.gameObject.SetActive(false);
-            handleToEnable.enabled = true;
+            if (visualLockToHide != null)
+                visualLockToHide.SetActive(false);
+
+            if (handleToEnable != null)
+                handleToEnable.enabled = true;
+
+            // Play door sound
+            if (audioSource != null && doorSound != null)
+            {
+                audioSource.PlayOneShot(
+                    doorSound,
+                    soundVolume
+                );
+            }
+
+            Debug.Log("Keycard accepted! Door unlocked.");
         }
 
         keycardTransform = null;

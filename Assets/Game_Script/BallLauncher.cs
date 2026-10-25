@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
 
 public class BallLauncher : MonoBehaviour
 {
@@ -13,11 +14,13 @@ public class BallLauncher : MonoBehaviour
     [Header("Sound Effect")]
     public AudioSource audioSource;
     public AudioClip fireSound;
+
     [Range(0f, 1f)]
     public float soundVolume = 1f;
 
     [Header("Muzzle Flash Effects")]
-    public ParticleSystem[] muzzleFlashEffects = new ParticleSystem[5];
+    public ParticleSystem[] muzzleFlashEffects =
+        new ParticleSystem[5];
 
     [Header("Muzzle Light Effect")]
     public Light muzzleLight;
@@ -34,11 +37,7 @@ public class BallLauncher : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            Shoot();
-        }
-
+        // ปิดแสงวาบเมื่อครบเวลา
         if (muzzleLight != null &&
             muzzleLight.enabled &&
             Time.time >= lightOffTime)
@@ -47,6 +46,7 @@ public class BallLauncher : MonoBehaviour
         }
     }
 
+    // เรียกผ่าน XR Grab Interactable Event
     public void Shoot()
     {
         if (Time.time < nextFireTime)
@@ -80,46 +80,44 @@ public class BallLauncher : MonoBehaviour
         }
         else
         {
-            Debug.LogError("Ball Prefab has no Rigidbody!");
+            Debug.LogError(
+                "Ball Prefab has no Rigidbody!"
+            );
         }
 
-        // เล่นเสียงยิง
+        // เล่นเสียง
         if (audioSource != null && fireSound != null)
         {
-            audioSource.PlayOneShot(fireSound, soundVolume);
+            audioSource.PlayOneShot(
+                fireSound,
+                soundVolume
+            );
         }
 
-        // เล่น Particle Effects ทั้ง 5 อัน
+        // เล่น Particle Effects
         if (muzzleFlashEffects != null)
         {
-            for (int i = 0; i < muzzleFlashEffects.Length; i++)
+            foreach (ParticleSystem effect
+                     in muzzleFlashEffects)
             {
-                ParticleSystem effect = muzzleFlashEffects[i];
-
                 if (effect == null)
-                {
-                    Debug.LogWarning(
-                        "Effect ช่อง " + i + " ยังไม่ได้ใส่"
-                    );
                     continue;
-                }
 
-                // เปิดใช้งาน Effect
                 effect.gameObject.SetActive(true);
 
-                // ย้ายไปยังตำแหน่งปากกระบอกปืน
-                effect.transform.position = launchPoint.position;
-                effect.transform.rotation = launchPoint.rotation;
+                effect.transform.position =
+                    launchPoint.position;
 
-                // ล้างอนุภาคเก่าและเล่นใหม่
+                effect.transform.rotation =
+                    launchPoint.rotation;
+
                 effect.Stop(
                     true,
-                    ParticleSystemStopBehavior.StopEmittingAndClear
+                    ParticleSystemStopBehavior
+                        .StopEmittingAndClear
                 );
 
                 effect.Play(true);
-
-                Debug.Log("ยิง Effect: " + effect.name);
             }
         }
 

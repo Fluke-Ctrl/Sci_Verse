@@ -11,6 +11,12 @@ public class BallTarget : MonoBehaviour
     [Header("Reward Manager")]
     public TargetRewardManager rewardManager;
 
+    [Header("Hit Sound")]
+    public AudioSource audioSource;
+    public AudioClip hitSound;
+    [Range(0f, 1f)]
+    public float hitVolume = 1f;
+
     private bool hasBeenHit = false;
 
     private void Start()
@@ -18,9 +24,11 @@ public class BallTarget : MonoBehaviour
         if (targetRenderer == null)
             targetRenderer = GetComponent<Renderer>();
 
-        // เป้าที่ยังไม่โดนยิงเป็นสีแดง
         if (targetRenderer != null && redMaterial != null)
             targetRenderer.material = redMaterial;
+
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
     }
 
     private void OnCollisionEnter(Collision collision)
@@ -33,16 +41,18 @@ public class BallTarget : MonoBehaviour
 
         hasBeenHit = true;
 
-        // เปลี่ยนเป้าเป็นสีเขียวเมื่อถูกยิง
+        // เปลี่ยนสีเป้าเป็นสีเขียว
         if (targetRenderer != null && greenMaterial != null)
             targetRenderer.material = greenMaterial;
+
+        // เล่นเสียงเมื่อกระสุนโดนเป้า
+        if (audioSource != null && hitSound != null)
+            audioSource.PlayOneShot(hitSound, hitVolume);
 
         // แจ้งระบบนับจำนวนเป้าที่ถูกยิง
         if (rewardManager != null)
             rewardManager.TargetHit(this);
 
         Debug.Log("Target hit: " + gameObject.name);
-
-        // ไม่ปิด GameObject เพราะต้องการให้เห็นสีเขียว
     }
 }

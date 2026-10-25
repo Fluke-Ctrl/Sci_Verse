@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
@@ -12,7 +13,16 @@ public class TouchButton : XRBaseInteractable
 
     [Header("Button Data")]
     public int buttonNumber;
-    [FormerlySerializedAs("linkedKeypad")] public NumberPad linkedNumberPad;
+
+    [FormerlySerializedAs("linkedKeypad")]
+    public NumberPad linkedNumberPad;
+
+    [Header("Button Sound")]
+    public AudioSource audioSource;
+    public AudioClip buttonPressSound;
+
+    [Range(0f, 1f)]
+    public float soundVolume = 1f;
 
     private int numberOfInteractor = 0;
     private Renderer rendererToChange;
@@ -22,34 +32,63 @@ public class TouchButton : XRBaseInteractable
         rendererToChange = GetComponent<MeshRenderer>();
     }
 
-    public override bool IsHoverableBy(IXRHoverInteractor interactor)
+    public override bool IsHoverableBy(
+        IXRHoverInteractor interactor)
     {
-        return base.IsHoverableBy(interactor) && (interactor is UnityEngine.XR.Interaction.Toolkit.Interactors.XRDirectInteractor);
+        return base.IsHoverableBy(interactor)
+            && interactor is XRDirectInteractor;
     }
 
-    protected override void OnHoverEntered(HoverEnterEventArgs args)
+    protected override void OnHoverEntered(
+        HoverEnterEventArgs args)
     {
         base.OnHoverEntered(args);
 
         if (numberOfInteractor == 0)
         {
-            rendererToChange.material = touchedMaterial;
+            if (rendererToChange != null &&
+                touchedMaterial != null)
+            {
+                rendererToChange.material = touchedMaterial;
+            }
 
-            linkedNumberPad.ButttonPressed(buttonNumber);
+            // Play button press sound
+            if (audioSource != null &&
+                buttonPressSound != null)
+            {
+                audioSource.PlayOneShot(
+                    buttonPressSound,
+                    soundVolume
+                );
+            }
+
+            // Send button number to NumberPad
+            if (linkedNumberPad != null)
+            {
+                linkedNumberPad.ButttonPressed(
+                    buttonNumber
+                );
+            }
         }
 
         numberOfInteractor += 1;
     }
 
-    protected override void OnHoverExited(HoverExitEventArgs args)
+    protected override void OnHoverExited(
+        HoverExitEventArgs args)
     {
         base.OnHoverExited(args);
 
-        numberOfInteractor -= 1;
+        numberOfInteractor =
+            Mathf.Max(0, numberOfInteractor - 1);
 
         if (numberOfInteractor == 0)
         {
-            rendererToChange.material = normalMaterial;
+            if (rendererToChange != null &&
+                normalMaterial != null)
+            {
+                rendererToChange.material = normalMaterial;
+            }
         }
     }
 }

@@ -12,6 +12,10 @@ public class ConsoleButton : MonoBehaviour
     [Header("Button Settings")]
     public ButtonType buttonType;
 
+    [Header("Button Sound")]
+    public AudioSource audioSource;
+    public AudioClip pressSound;
+
     [Header("Target Slot")]
     public SymbolSlot targetSlot;
 
@@ -20,6 +24,12 @@ public class ConsoleButton : MonoBehaviour
 
     public void PressButton()
     {
+        // Play button sound
+        if (audioSource != null && pressSound != null)
+        {
+            audioSource.PlayOneShot(pressSound);
+        }
+
         if (buttonType == ButtonType.Submit)
         {
             if (puzzleManager != null)
@@ -28,9 +38,7 @@ public class ConsoleButton : MonoBehaviour
             }
             else
             {
-                Debug.LogWarning(
-                    "Puzzle Manager is missing!"
-                );
+                Debug.LogWarning("Puzzle Manager is missing!");
             }
 
             return;

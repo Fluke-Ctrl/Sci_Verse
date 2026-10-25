@@ -12,6 +12,10 @@ public class PuzzleManager : MonoBehaviour
     public GameObject doorCollider;
     public TMP_Text resultText;
 
+    [Header("Puzzle Complete Sound")]
+    public AudioSource audioSource;
+    public AudioClip puzzleCompleteSound;
+
     [Header("Reward Prefab")]
     public GameObject rewardPrefab;
     public Transform spawnPoint;
@@ -57,6 +61,12 @@ public class PuzzleManager : MonoBehaviour
     {
         puzzleSolved = true;
 
+        // Play puzzle complete sound
+        if (audioSource != null && puzzleCompleteSound != null)
+        {
+            audioSource.PlayOneShot(puzzleCompleteSound);
+        }
+
         if (resultText != null)
             resultText.text = "ESCAPE COMPLETE!";
 
@@ -66,7 +76,7 @@ public class PuzzleManager : MonoBehaviour
         if (doorCollider != null)
             doorCollider.SetActive(false);
 
-        // Spawn Reward เมื่อแก้ Puzzle สำเร็จ
+        // Spawn Reward
         if (rewardPrefab != null && spawnPoint != null)
         {
             Instantiate(
