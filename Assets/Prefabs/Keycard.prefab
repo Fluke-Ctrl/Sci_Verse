@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 3151764427210207285}
   - component: {fileID: 3151764427210207294}
   - component: {fileID: -2085638530373163504}
+  - component: {fileID: 3922679360045319137}
   m_Layer: 0
   m_Name: Keycard
   m_TagString: Player
@@ -272,6 +273,22 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &3922679360045319137
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3151764427210207284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GrabSound
+  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  releaseClip: {fileID: 0}
+  volume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1 &6537126280681422184
 GameObject:
   m_ObjectHideFlags: 0
