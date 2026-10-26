@@ -151819,7 +151819,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.033
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -404417,7 +404417,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.033
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -581097,7 +581097,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
-  m_Volume: 1
+  m_Volume: 0.03
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -636299,7 +636299,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FootstepSound
   head: {fileID: 0}
   defaultClips:
-  - {fileID: 8300000, guid: 6e9542d6eaff28046b017d30d17de007, type: 3}
+  - {fileID: 8300000, guid: a48232acc04a81b4fbd2a8087c12637f, type: 3}
   surfaces: []
   stepDistance: 0.7
   minSpeed: 0.3
