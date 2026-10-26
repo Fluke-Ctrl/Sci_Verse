@@ -15,7 +15,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 1
   m_IsActive: 1
 --- !u!4 &6392875889911570254
 Transform:
@@ -157,7 +157,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
+  m_StaticEditorFlags: 1
   m_IsActive: 1
 --- !u!4 &5666563711755127469
 Transform:
@@ -296,6 +296,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -9222887797016413636, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8701963728267299276, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: -8701963728267299276, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -352,18 +360,42 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8068073526183931155, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7440049873495906475, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: -7440049873495906475, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d857b0b58bd6fac46a82ce39a42ef458, type: 2}
+    - target: {fileID: -5304914110395389297, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -5076090083013275273, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: -5076090083013275273, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d857b0b58bd6fac46a82ce39a42ef458, type: 2}
     - target: {fileID: -4094264060317269807, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -4094264060317269807, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d857b0b58bd6fac46a82ce39a42ef458, type: 2}
+    - target: {fileID: -305091885687274788, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_ReceiveGI
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: -305091885687274788, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -371,6 +403,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
       propertyPath: m_Name
       value: DoorPadlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 978263148236074363, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3499042329486330202, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -530,6 +570,8 @@ MonoBehaviour:
   doorWeight: 20
   handleToHandLine: {fileID: 7631192986110739338}
   dragVectorLine: {fileID: 7154191674478982623}
+  audioSource: {fileID: 0}
+  dragSound: {fileID: 0}
 --- !u!4 &2566907168132976773 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -6816164700748304134, guid: 126c979a7d3d0cf4fba5bea5143fef62, type: 3}
