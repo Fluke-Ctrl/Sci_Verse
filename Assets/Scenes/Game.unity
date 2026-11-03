@@ -635061,7 +635061,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FootstepSound
   head: {fileID: 0}
   defaultClips:
-  - {fileID: 8300000, guid: a48232acc04a81b4fbd2a8087c12637f, type: 3}
+  - {fileID: 8300000, guid: bf788b84f4cba554c915c7205c7290e4, type: 3}
   surfaces: []
   stepDistance: 0.7
   minSpeed: 0.3
