@@ -9755,7 +9755,7 @@ MonoBehaviour:
   codePaperPrefab: {fileID: 6230000396443066815, guid: a22c8df69881cd6408a4be04452de447, type: 3}
   paperSpawnPoint: {fileID: 1065652626}
   audioSource: {fileID: 34494578}
-  puzzleCompleteSound: {fileID: 8300000, guid: ffa67130b8bb74c7f8bc2b3ce9149daf, type: 3}
+  puzzleCompleteSound: {fileID: 8300000, guid: 67d8fba7fa7e5e74a8fcecc0e6e98220, type: 3}
   soundVolume: 1
 --- !u!82 &34494578
 AudioSource:
@@ -20561,6 +20561,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeycardSpawner
   keyCardPrefab: {fileID: 3151764427210207284, guid: ddedeebf7a71cfc41bc1d847d392fdc6, type: 3}
+  spawnDelay: 3
   audioSource: {fileID: 71330278}
   spawnSound: {fileID: 8300000, guid: 484ad0bd82ca4b1428ba9210d8efe4b1, type: 3}
   soundVolume: 1
@@ -43649,6 +43650,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1001 &146933916
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57690,6 +57760,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1864200365}
     m_Modifications:
+    - target: {fileID: 1606014075956957108, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2089711187626622012, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2197189534214131886, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2355964700655842916, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2426313167451313655, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2572056309648246906, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: sequence
       value: 5555
@@ -57705,11 +57799,11 @@ PrefabInstance:
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: wrongCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0eb6eed5d7eadff4f8ee8bafe545593e, type: 3}
+      objectReference: {fileID: 8300000, guid: 898ddbf87f4609947b1360037d51784e, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: correctCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: b994491be8693ca4f89052d4c14f91fb, type: 3}
+      objectReference: {fileID: 8300000, guid: 26978aaa73d124044b4f839c56477c03, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: inputDisplayText
       value: 
@@ -57718,6 +57812,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Numberpad (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5166580373899276221, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 5758809305417944045, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.34700012
@@ -57758,6 +57856,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 91.102
       objectReference: {fileID: 0}
+    - target: {fileID: 6534656014830006401, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6674031128719527854, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6870951932091154162, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -60711,6 +60821,30 @@ PrefabInstance:
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
       objectReference: {fileID: 0}
+    - target: {fileID: 1606014075956957108, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2089711187626622012, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2197189534214131886, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2355964700655842916, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2426313167451313655, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2572056309648246906, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: sequence
       value: 5481
@@ -60726,11 +60860,11 @@ PrefabInstance:
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: wrongCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0eb6eed5d7eadff4f8ee8bafe545593e, type: 3}
+      objectReference: {fileID: 8300000, guid: 898ddbf87f4609947b1360037d51784e, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: correctCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: b994491be8693ca4f89052d4c14f91fb, type: 3}
+      objectReference: {fileID: 8300000, guid: 26978aaa73d124044b4f839c56477c03, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: inputDisplayText
       value: 
@@ -60747,6 +60881,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Numberpad (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5166580373899276221, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 5758809305417944045, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: m_RootOrder
       value: 7
@@ -60803,6 +60941,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 91.102
       objectReference: {fileID: 0}
+    - target: {fileID: 6534656014830006401, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6674031128719527854, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6870951932091154162, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 8490815496932969762, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
       value: 1801810542
@@ -60923,6 +61073,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!114 &208429255
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60935,6 +61154,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!114 &208429256
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -60947,6 +61235,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!4 &208429258 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5758809305417944045, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
@@ -77013,6 +77370,7 @@ GameObject:
   - component: {fileID: 267489234}
   - component: {fileID: 267489235}
   - component: {fileID: 267489236}
+  - component: {fileID: 267489237}
   m_Layer: 0
   m_Name: Keycard_Spawner
   m_TagString: Untagged
@@ -77048,6 +77406,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeycardSpawner
   keyCardPrefab: {fileID: 3151764427210207284, guid: ddedeebf7a71cfc41bc1d847d392fdc6, type: 3}
+  spawnDelay: 3
   audioSource: {fileID: 267489236}
   spawnSound: {fileID: 8300000, guid: 484ad0bd82ca4b1428ba9210d8efe4b1, type: 3}
   soundVolume: 1
@@ -77148,6 +77507,22 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &267489237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 267489233}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a272dc9790d79048b4e16744f3c1648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Cardswipesound
+  audioSource: {fileID: 0}
+  swipeSound: {fileID: 0}
+  swipeVolume: 1
+  pitchRange: {x: 0.95, y: 1.05}
 --- !u!1001 &267599957
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -151307,7 +151682,7 @@ PrefabInstance:
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: dragSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0286a73591cdaf34582fc6fba3aa6c41, type: 3}
+      objectReference: {fileID: 8300000, guid: 253974f54b33679419152317ffc05629, type: 3}
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: audioSource
       value: 
@@ -168969,6 +169344,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1 &583035343
 GameObject:
   m_ObjectHideFlags: 0
@@ -176060,6 +176504,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KeycardSpawner
   keyCardPrefab: {fileID: 3151764427210207284, guid: ddedeebf7a71cfc41bc1d847d392fdc6, type: 3}
+  spawnDelay: 3
   audioSource: {fileID: 606274323}
   spawnSound: {fileID: 8300000, guid: 484ad0bd82ca4b1428ba9210d8efe4b1, type: 3}
   soundVolume: 1
@@ -196027,7 +196472,7 @@ PrefabInstance:
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: hitSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 974075e28fe359b429eee868b3774d04, type: 3}
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: audioSource
       value: 
@@ -232609,6 +233054,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1001 &782620406
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -243573,7 +244087,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleButton
   buttonType: 1
   audioSource: {fileID: 1894099997}
-  pressSound: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  pressSound: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
   targetSlot: {fileID: 0}
   puzzleManager: {fileID: 1174204402}
 --- !u!82 &819396578
@@ -246060,7 +246574,7 @@ PrefabInstance:
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: hitSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 974075e28fe359b429eee868b3774d04, type: 3}
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: audioSource
       value: 
@@ -249674,7 +250188,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleButton
   buttonType: 0
   audioSource: {fileID: 1894099997}
-  pressSound: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  pressSound: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
   targetSlot: {fileID: 1114417332}
   puzzleManager: {fileID: 1174204402}
 --- !u!82 &836507767
@@ -286305,6 +286819,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1 &966548979
 GameObject:
   m_ObjectHideFlags: 0
@@ -327396,7 +327979,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleButton
   buttonType: 0
   audioSource: {fileID: 1894099997}
-  pressSound: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  pressSound: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
   targetSlot: {fileID: 1681888319}
   puzzleManager: {fileID: 1174204402}
 --- !u!82 &1115917882
@@ -336024,7 +336607,7 @@ PrefabInstance:
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: dragSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0286a73591cdaf34582fc6fba3aa6c41, type: 3}
+      objectReference: {fileID: 8300000, guid: 253974f54b33679419152317ffc05629, type: 3}
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: audioSource
       value: 
@@ -340438,7 +341021,7 @@ PrefabInstance:
     - target: {fileID: -5251580359527131752, guid: 04b259c1a3608204b9d492fdb8656bb1, type: 3}
       propertyPath: triggerSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 49857caf2b0fa9d44aa6de96f7b70221, type: 3}
     - target: {fileID: -5251580359527131752, guid: 04b259c1a3608204b9d492fdb8656bb1, type: 3}
       propertyPath: normalColor.b
       value: 0
@@ -345313,7 +345896,7 @@ MonoBehaviour:
   doorCollider: {fileID: 0}
   resultText: {fileID: 0}
   audioSource: {fileID: 1174204404}
-  puzzleCompleteSound: {fileID: 8300000, guid: ffa67130b8bb74c7f8bc2b3ce9149daf, type: 3}
+  puzzleCompleteSound: {fileID: 8300000, guid: 67d8fba7fa7e5e74a8fcecc0e6e98220, type: 3}
   rewardPrefab: {fileID: 6230000396443066815, guid: 6306a3e7c6d49174fafa6e6cf81a070a, type: 3}
   spawnPoint: {fileID: 390536768}
 --- !u!4 &1174204403
@@ -357607,6 +358190,88 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4205686262824721641, guid: 7ba0db8bf8646c74a8b203a0409e51ed, type: 3}
   m_PrefabInstance: {fileID: 1219536007}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1219610385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1219610386}
+  - component: {fileID: 1219610387}
+  m_Layer: 0
+  m_Name: Move
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1219610386
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219610385}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7196723497757427971}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1219610387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1219610385}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 626a4d6723d6ad24b9aebb811ad5a3dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.XR.Interaction.Toolkit::UnityEngine.XR.Interaction.Toolkit.Locomotion.Movement.ContinuousMoveProvider
+  m_Mediator: {fileID: 921658357}
+  m_TransformationPriority: 0
+  m_MoveSpeed: 1
+  m_InAirControlModifier: 0.5
+  m_EnableStrafe: 1
+  m_EnableFly: 0
+  m_ForwardSource: {fileID: 1125395381809813730}
+  m_LeftHandMoveInput:
+    m_InputSourceMode: 2
+    m_InputAction:
+      m_Name: Left Hand Move
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: a52218a2-fbfe-4186-a6ce-a39dbfb73962
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
+    m_InputActionReference: {fileID: 6972639530819350904, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    m_ObjectReferenceObject: {fileID: 0}
+    m_ManualValue: {x: 0, y: 0}
+  m_RightHandMoveInput:
+    m_InputSourceMode: 2
+    m_InputAction:
+      m_Name: Right Hand Move
+      m_Type: 0
+      m_ExpectedControlType: Vector2
+      m_Id: 7411da9f-de31-434a-b6b4-9d82f86b49ef
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+      m_Priority: 0
+    m_InputActionReference: {fileID: -8198699208435500284, guid: c348712bda248c246b8c49b3db54643f, type: 3}
+    m_ObjectReferenceObject: {fileID: 0}
+    m_ManualValue: {x: 0, y: 0}
+  m_UseGravity: 1
 --- !u!1001 &1219879026
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -365452,6 +366117,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1001 &1247557574
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -383805,7 +384539,7 @@ PrefabInstance:
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: dragSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0286a73591cdaf34582fc6fba3aa6c41, type: 3}
+      objectReference: {fileID: 8300000, guid: 253974f54b33679419152317ffc05629, type: 3}
     - target: {fileID: 491213667827559182, guid: 505ab3b2ca9f8d943940d674d65aac07, type: 3}
       propertyPath: audioSource
       value: 
@@ -401073,7 +401807,7 @@ MonoBehaviour:
   rewardPrefab: {fileID: 6230000396443066815, guid: f0bf6b413fa740343aa7235f9e0a3d85, type: 3}
   rewardSpawnPoint: {fileID: 2144156704}
   audioSource: {fileID: 1370884908}
-  puzzlePassedSound: {fileID: 8300000, guid: ffa67130b8bb74c7f8bc2b3ce9149daf, type: 3}
+  puzzlePassedSound: {fileID: 8300000, guid: 67d8fba7fa7e5e74a8fcecc0e6e98220, type: 3}
   soundVolume: 1
 --- !u!82 &1370884908
 AudioSource:
@@ -402756,6 +403490,30 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 686410010}
     m_Modifications:
+    - target: {fileID: 1606014075956957108, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2089711187626622012, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2197189534214131886, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2355964700655842916, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2426313167451313655, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 2572056309648246906, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: sequence
       value: 3549
@@ -402771,11 +403529,11 @@ PrefabInstance:
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: wrongCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: 0eb6eed5d7eadff4f8ee8bafe545593e, type: 3}
+      objectReference: {fileID: 8300000, guid: 898ddbf87f4609947b1360037d51784e, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: correctCodeSound
       value: 
-      objectReference: {fileID: 8300000, guid: b994491be8693ca4f89052d4c14f91fb, type: 3}
+      objectReference: {fileID: 8300000, guid: 26978aaa73d124044b4f839c56477c03, type: 3}
     - target: {fileID: 2609831704575079841, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: inputDisplayText
       value: 
@@ -402784,6 +403542,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Numberpad (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5166580373899276221, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     - target: {fileID: 5758809305417944045, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4.226997
@@ -402824,6 +403586,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 91.102
       objectReference: {fileID: 0}
+    - target: {fileID: 6534656014830006401, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6674031128719527854, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
+    - target: {fileID: 6870951932091154162, guid: e97db2d0c9847b248aa9914c68ccfa8f, type: 3}
+      propertyPath: buttonPressSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -416064,6 +416838,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1001 &1421071444
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -435543,7 +436386,7 @@ PrefabInstance:
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: hitSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 974075e28fe359b429eee868b3774d04, type: 3}
     - target: {fileID: 8011759282904554747, guid: 85fdb4130d52f954db64a0e283bc2051, type: 3}
       propertyPath: audioSource
       value: 
@@ -438640,7 +439483,7 @@ PrefabInstance:
     - target: {fileID: -2102685370097563181, guid: b6a9934b2b2ce334a9549852e9a2243a, type: 3}
       propertyPath: triggerSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 49857caf2b0fa9d44aa6de96f7b70221, type: 3}
     - target: {fileID: 2797756169743698651, guid: b6a9934b2b2ce334a9549852e9a2243a, type: 3}
       propertyPath: m_Name
       value: PressurePlate
@@ -465902,6 +466745,75 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d06ae99a766e9d4ba15b7d53fea2e5d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchButton
+  m_InteractionManager: {fileID: 0}
+  m_Colliders: []
+  m_InteractionLayers:
+    m_Bits: 1
+  m_DistanceCalculationMode: 1
+  m_SelectMode: 0
+  m_FocusMode: 1
+  m_CustomReticle: {fileID: 0}
+  m_AllowGazeInteraction: 0
+  m_AllowGazeSelect: 0
+  m_OverrideGazeTimeToSelect: 0
+  m_GazeTimeToSelect: 0.5
+  m_OverrideTimeToAutoDeselectGaze: 0
+  m_TimeToAutoDeselectGaze: 3
+  m_AllowGazeAssistance: 0
+  m_FirstHoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastHoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_HoverExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstSelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastSelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_SelectExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FirstFocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_LastFocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusEntered:
+    m_PersistentCalls:
+      m_Calls: []
+  m_FocusExited:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Activated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Deactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  m_StartingHoverFilters: []
+  m_StartingSelectFilters: []
+  m_StartingInteractionStrengthFilters: []
+  m_AutoFindParentInteractableInHierarchy: 0
+  m_ParentInteractableObject: {fileID: 0}
+  normalMaterial: {fileID: 0}
+  touchedMaterial: {fileID: 0}
+  buttonNumber: 0
+  linkedNumberPad: {fileID: 0}
+  audioSource: {fileID: 0}
+  buttonPressSound: {fileID: 0}
+  soundVolume: 1
 --- !u!1001 &1589257443
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -535124,7 +536036,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  grabClip: {fileID: 0}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
@@ -543231,7 +544143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  grabClip: {fileID: 0}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
@@ -549203,7 +550115,7 @@ PrefabInstance:
     - target: {fileID: 1508251272982319947, guid: dcf61d2d4f0dbf947b81cb4e5ff31200, type: 3}
       propertyPath: triggerSound
       value: 
-      objectReference: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+      objectReference: {fileID: 8300000, guid: 49857caf2b0fa9d44aa6de96f7b70221, type: 3}
     - target: {fileID: 1508251272982319947, guid: dcf61d2d4f0dbf947b81cb4e5ff31200, type: 3}
       propertyPath: normalColor.b
       value: 0
@@ -557739,7 +558651,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleButton
   buttonType: 0
   audioSource: {fileID: 1894099997}
-  pressSound: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  pressSound: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
   targetSlot: {fileID: 1699316992}
   puzzleManager: {fileID: 1174204402}
 --- !u!82 &1894099997
@@ -581827,7 +582739,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 8300000, guid: 6f55f00d8cf9664448f8531c2c1fb183, type: 3}
+  grabClip: {fileID: 0}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
@@ -591953,7 +592865,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ConsoleButton
   buttonType: 0
   audioSource: {fileID: 1894099997}
-  pressSound: {fileID: 8300000, guid: 16fba6d30ed741d4a9fdd6e79ee2f3ac, type: 3}
+  pressSound: {fileID: 8300000, guid: 3235fd9fc8f74c7448c911ee887c3649, type: 3}
   targetSlot: {fileID: 516409926}
   puzzleManager: {fileID: 1174204402}
 --- !u!82 &2009767216
@@ -634432,6 +635344,7 @@ Transform:
   - {fileID: 1125395381809813730}
   - {fileID: 5010905614370395172}
   - {fileID: 2585083446234198461}
+  - {fileID: 1219610386}
   m_Father: {fileID: 6140488902814369571}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!33 &7216649109547339369
@@ -635922,7 +636835,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 8300000, guid: bbdad31340ff91641a45ab617ef122a3, type: 3}
+  grabClip: {fileID: 0}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}

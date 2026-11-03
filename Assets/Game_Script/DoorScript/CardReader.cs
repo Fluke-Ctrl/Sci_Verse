@@ -1,4 +1,4 @@
-
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactors;
@@ -19,6 +19,9 @@ public class CardReader : XRSocketInteractor
 
     [Range(0f, 1f)]
     public float soundVolume = 1f;
+
+    [Header("Card Fall Delay")]
+    public float fallDelay = 3f;
 
     private Vector3 hoverEntry;
     private bool swipIsValid;
@@ -71,10 +74,39 @@ public class CardReader : XRSocketInteractor
                 );
             }
 
+            // หน่วงการ์ดไว้ก่อนตก
+            if (keycardTransform.TryGetComponent(out Rigidbody rb))
+            {
+                StartCoroutine(HoldCardRoutine(rb, args.interactableObject));
+            }
+
             Debug.Log("Keycard accepted! Door unlocked.");
         }
 
         keycardTransform = null;
+    }
+
+    private IEnumerator HoldCardRoutine(Rigidbody rb, IXRHoverInteractable interactable)
+    {
+        // ถ้าผู้เล่นยังถือการ์ดอยู่ ให้ XRI จัดการเอง ไม่ต้องหน่วง
+        var selectable = interactable as IXRSelectInteractable;
+        if (selectable != null && selectable.isSelected)
+            yield break;
+
+        bool wasKinematic = rb.isKinematic;
+
+        rb.linearVelocity = Vector3.zero;       // ถ้าใช้ Unity เวอร์ชันเก่า (ก่อน Unity 6) ใช้ rb.velocity
+        rb.angularVelocity = Vector3.zero;
+        rb.isKinematic = true;                  // ลอยค้าง
+
+        yield return new WaitForSeconds(fallDelay);
+
+        if (rb != null)
+        {
+            // ถ้าระหว่างรอผู้เล่นหยิบการ์ดไปแล้ว ปล่อยให้ XRI จัดการ
+            if (selectable == null || !selectable.isSelected)
+                rb.isKinematic = wasKinematic;  // คืนค่าเดิม แล้วการ์ดจะตก
+        }
     }
 
     private void Update()
