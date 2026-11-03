@@ -77523,6 +77523,7 @@ MonoBehaviour:
   swipeSound: {fileID: 0}
   swipeVolume: 1
   pitchRange: {x: 0.95, y: 1.05}
+  reader: {fileID: 0}
 --- !u!1001 &267599957
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -463974,7 +463975,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FinishTrigger
   gameEndingManager: {fileID: 441797571}
   audioSource: {fileID: 1580545283}
-  finishSound: {fileID: 8300000, guid: ffa67130b8bb74c7f8bc2b3ce9149daf, type: 3}
+  finishSound: {fileID: 8300000, guid: 16e0df50842012943b11bddc2bad433c, type: 3}
 --- !u!82 &1580545283
 AudioSource:
   m_ObjectHideFlags: 0
@@ -536036,7 +536037,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 0}
+  grabClip: {fileID: 8300000, guid: 2aa2748c8173c95468f669b8e2a96933, type: 3}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
@@ -544143,7 +544144,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 0}
+  grabClip: {fileID: 8300000, guid: 2aa2748c8173c95468f669b8e2a96933, type: 3}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
@@ -582739,7 +582740,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2b13d3dbcbbefe40a1fed28b357a87d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GrabSound
-  grabClip: {fileID: 0}
+  grabClip: {fileID: 8300000, guid: 2aa2748c8173c95468f669b8e2a96933, type: 3}
   releaseClip: {fileID: 0}
   impactClips:
   - {fileID: 8300000, guid: b8c5fc87ce78fc747a242e3530ca9b55, type: 3}
